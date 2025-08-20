@@ -1,0 +1,37 @@
+# Python 
+__pycache__/ 
+*.py[cod] 
+*$py.class 
+*.so 
+.Python 
+env/ 
+venv/ 
+.venv/ 
+pip-log.txt 
+pip-delete-this-directory.txt 
+ 
+# Jupyter Notebook 
+.ipynb_checkpoints 
+ 
+# Data files 
+*.csv 
+*.json 
+*.pkl 
+*.h5 
+data/raw/ 
+data/processed/ 
+ 
+# Results 
+results/ 
+output/ 
+logs/ 
+ 
+# IDE 
+.vscode/ 
+.idea/ 
+*.swp 
+*.swo 
+ 
+# OS 
+.DS_Store 
+Thumbs.db 
